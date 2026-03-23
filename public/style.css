@@ -1,0 +1,12 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f8f8f8; }
+header { background: #2c3e50; color: white; padding: 18px 24px; }
+nav { display: flex; gap: 8px; padding: 12px 24px; background: #ecf0f1; }
+nav button { padding: 8px 16px; cursor: pointer; border: 1px solid #bdc3c7; background: white; }
+nav button.active { background: #3498db; color: white; border-color: #2980b9; }
+main { padding: 12px 24px; }
+.form-row { display: flex; gap: 8px; margin-bottom: 12px; }
+input[type="text"] { padding: 8px; border: 1px solid #bbb; border-radius: 3px; }
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { border: 1px solid #ccc; padding: 8px; }
+th { background: #34495e; color: white; }
+button.action { padding: 5px 10px; border: 1px solid #3498db; background: #3498db; color: white; border-radius: 3px; cursor: pointer; }

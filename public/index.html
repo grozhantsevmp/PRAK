@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Гибридная библиотека</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header><h1>Гибридная система управления библиотекой</h1></header>
+  <nav>
+    <button data-tab="physical">Физические книги</button>
+    <button data-tab="digital">Цифровые ресурсы</button>
+    <button data-tab="admin">Админ-панель</button>
+  </nav>
+  <main>
+    <section id="physical" class="tab-content">
+      <h2>Поиск физических книг</h2>
+      <div class="form-row">
+        <input id="filter-author" type="text" placeholder="Автор" />
+        <input id="filter-inv" type="text" placeholder="Инвентарный номер" />
+        <button id="search-physical">Найти</button>
+      </div>
+      <table id="physical-table">
+        <thead><tr><th>Инв. номер</th><th>Название</th><th>Автор</th><th>Год</th><th>Место</th><th>Статус</th><th>Действие</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section id="digital" class="tab-content" style="display:none;">
+      <h2>Каталог цифровых ресурсов</h2>
+      <table id="digital-table">
+        <thead><tr><th>Название</th><th>Автор</th><th>Формат</th><th>Размер</th><th>Загрузки</th><th>Действие</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section id="admin" class="tab-content" style="display:none;">
+      <h2>Админ-панель</h2>
+      <p>Отчет просроченных книг:</p>
+      <iframe src="/php/report.php?type=overdue" title="Overdue report" style="border:1px solid #999; width:100%; min-height:400px;"></iframe>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
